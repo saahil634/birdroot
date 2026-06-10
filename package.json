@@ -1,0 +1,14 @@
+{
+  "name": "birdroot",
+  "version": "1.0.0",
+  "description": "Static personal website for www.birdroot.org",
+  "scripts": {
+    "dev": "python3 -m http.server 8000"
+  },
+  "keywords": [],
+  "author": "Turam Purty",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
