@@ -23,7 +23,7 @@
         <h1 id="welcome">Research, writing,<br>and a few open threads.</h1>
         <p>I’m Turam. Welcome to this little corner of my work.</p>
         <p>Birdroot brings together my research, writing, and experimental public work on data, relation, and data sovereignty.</p>
-        <p>For a fuller introduction, you can <a href="assets/Turam_Purty_CV_Nov27_26.pdf" data-pdf-viewer data-pdf-title="Curriculum Vitae">read my CV</a> or <a href="assets/Turam_Purty_CV_Nov27_26.pdf" download>download a copy</a>.</p>
+        <p>For a fuller introduction, you can <a href="assets/Purty.T_CV_Dec03_26_R.pdf" data-pdf-viewer data-pdf-title="Curriculum Vitae">read my CV</a> or <a href="assets/Purty.T_CV_Dec03_26_R.pdf" download>download a copy</a>.</p>
       </section>
       <div class="entries">
         <section class="entry" aria-labelledby="project-title">
@@ -43,6 +43,25 @@
     </main>
     <footer><span>Turam Purty · Birdroot</span><span>Information. Copyright Turam Purty. Trustee 1/N.</span></footer>
   </div>
+  <button class="ask-launcher" id="ask-launcher" type="button" aria-haspopup="dialog" aria-controls="ask-dialog"><span class="birdroot-orbit"><img src="assets/Birdroot-logo.png" alt="" width="44" height="44"></span><span>Ask me a question</span></button>
+  <dialog id="ask-dialog" class="ask-dialog" aria-labelledby="ask-title">
+    <div class="ask-layout">
+      <header class="ask-header"><span class="ask-brand"><span class="birdroot-orbit"><img src="assets/Birdroot-logo.png" alt="" width="44" height="44"></span><span>Birdroot <span class="ask-ai">A Human-led AI experience</span></span></span><button id="ask-close" type="button">Back to the e-book</button></header>
+      <div class="ask-conversation">
+        <p class="eyebrow">A conversation starts with a question</p>
+        <h2 id="ask-title">What’s on your mind?</h2>
+        <p class="ask-disclosure">Your questions become an email <strong>record</strong> that you can send to me, and we can have a human-to-human conversation over email.</p>
+        <div id="ask-messages" class="ask-messages" role="log" aria-label="Conversation" aria-live="polite"><div class="ask-message"><span class="message-author">Birdroot</span><p>Hello, What would you like to ask Turam?</p></div></div>
+        <div class="ask-suggestions" aria-label="Question starters"><button type="button" data-question="I’d like to know more about your research.">Your research</button><button type="button" data-question="Could you tell me more about Birdroot: A Poem?">Your writing</button><button type="button" data-question="I’d like to talk about a possible collaboration.">Working together</button></div>
+      </div>
+      <form id="ask-form" class="ask-composer">
+        <label for="ask-question">Your question</label><textarea id="ask-question" name="question" rows="3" maxlength="4000" required placeholder="Ask me anything…"></textarea>
+        <div class="ask-composer-bottom"><span>This interaction opens your email app and prepares a message to my personal email address: onebuyen@gmail.com.</span><button type="submit">Prepare my question</button></div>
+        <p id="ask-status" role="status"></p>
+        <a id="ask-email" class="ask-email" hidden>Open email draft</a>
+      </form>
+    </div>
+  </dialog>
   <dialog id="pdf-modal" aria-labelledby="pdf-modal-title">
     <div class="viewer-header"><h2 id="pdf-modal-title">Document</h2><div><a id="pdf-modal-download" href="#" download>Download PDF</a><button type="button" id="pdf-close">Close</button></div></div>
     <p class="viewer-help">If the preview does not appear, <a id="pdf-modal-direct" href="#" target="_blank" rel="noopener">open the PDF in a new tab</a>.</p>
